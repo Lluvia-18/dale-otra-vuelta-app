@@ -2,7 +2,7 @@
 
 <img src="media/icon.png" alt="Icono de Dale la Vuelta" width="150">
 
-# Dale la Vuelta
+# Dale Otra Vuelta
 
 ### Todo merece otra oportunidad 🌱
 
