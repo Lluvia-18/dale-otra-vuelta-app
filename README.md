@@ -29,16 +29,16 @@ El proyecto busca disminuir residuos y fomentar una economía circular accesible
 
 ## Funciones principales
 
-- 🔐 Registro, inicio de sesión y permanencia de sesión.
-- 📦 Publicación de productos con fotografías, categoría, precio y ubicación.
-- 🔎 Búsqueda y filtros por categoría y municipio.
-- 💬 Conversaciones entre comprador y vendedor.
-- 🍃 Favoritos representados con una hoja.
-- 🛍️ Gestión de compras y publicaciones propias.
-- 🌿 Calificaciones mediante hojitas y sistema de eco-puntos.
-- ⏸️ Activación, pausa, edición y desactivación de publicaciones.
-- 🧾 Indicación opcional de comprobante para productos seleccionados.
-- 🛡️ Panel de administración para usuarios, publicaciones y categorías.
+-  Registro, inicio de sesión y permanencia de sesión.
+-  Publicación de productos con fotografías, categoría, precio y ubicación.
+-  Búsqueda y filtros por categoría y municipio.
+-  Conversaciones entre comprador y vendedor.
+-  Favoritos representados con una hoja.
+-  Gestión de compras y publicaciones propias.
+-  Calificaciones mediante hojitas y sistema de eco-puntos.
+-  Activación, pausa, edición y desactivación de publicaciones.
+-  Indicación opcional de comprobante para productos seleccionados.
+-  Panel de administración para usuarios, publicaciones y categorías.
 
 ## Capturas de pantalla
 
@@ -86,7 +86,7 @@ La versión académica utiliza **SQLite local**. Por ello, los datos se almacena
 
 ## Equipo ReCode
 
-- **Katya Valentina Grifaldo Martínez** — desarrollo y documentación.
+- **Katya Valentina Grifaldo Martínez** — documentación.
 - **Jan Carlo Martínez Martínez** — desarrollo y pruebas.
 - **Lluvia Estefanía Villanueva Lazo** — desarrollo, diseño e integración.
 
@@ -94,9 +94,9 @@ Proyecto realizado para la asignatura **Desarrollo de Aplicaciones Móviles**, c
 
 ## Repositorios y descarga
 
-- 📱 [Descargar la versión más reciente](https://github.com/Lluvia-18/dale-la-vuelta-app/releases/latest)
-- 💻 [Repositorio del código fuente](https://github.com/BadKitty-png/daleotravuelta)
-- 🏷️ [Consultar todas las versiones](https://github.com/Lluvia-18/dale-la-vuelta-app/releases)
+-  [Descargar la versión más reciente](https://github.com/Lluvia-18/dale-la-vuelta-app/releases/latest)
+-  [Repositorio del código fuente](https://github.com/BadKitty-png/daleotravuelta)
+-  [Consultar todas las versiones](https://github.com/Lluvia-18/dale-la-vuelta-app/releases)
 
 ## Aviso
 
