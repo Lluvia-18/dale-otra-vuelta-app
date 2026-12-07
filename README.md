@@ -9,11 +9,11 @@
 Aplicación móvil para publicar, vender, intercambiar y donar productos,
 impulsando la reutilización y el consumo responsable.
 
-[![Versión](https://img.shields.io/badge/versión-v1.0.0-D5AA21?style=for-the-badge)](https://github.com/Lluvia-18/dale-la-vuelta-app/releases/latest)
+[![Versión](https://img.shields.io/badge/versión-v1.0.0-D5AA21?style=for-the-badge)](https://github.com/Lluvia-18/dale-otra-vuelta-app/releases/latest)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3F7D57?style=for-the-badge&logo=android&logoColor=white)](#requisitos)
 [![Flutter](https://img.shields.io/badge/Flutter-Dart-3F7D57?style=for-the-badge&logo=flutter&logoColor=white)](#tecnologías)
 
-## [⬇️ DESCARGAR APK PARA ANDROID](https://github.com/Lluvia-18/dale-la-vuelta-app/releases/latest)
+## [⬇️ DESCARGAR APK PARA ANDROID](https://github.com/Lluvia-18/dale-otra-vuelta-app/releases/latest)
 
 **Descarga gratuita desde la sección oficial de Releases.**
 
@@ -60,7 +60,7 @@ El proyecto busca disminuir residuos y fomentar una economía circular accesible
 
 ## Cómo instalar la aplicación
 
-1. Abre la página de la [versión más reciente](https://github.com/Lluvia-18/dale-la-vuelta-app/releases/latest).
+1. Abre la página de la [versión más reciente](https://github.com/Lluvia-18/dale-otra-vuelta-app/releases/latest).
 2. En **Assets**, descarga el archivo con extensión `.apk`.
 3. Abre el archivo desde la carpeta **Descargas** de tu teléfono.
 4. Si Android lo solicita, autoriza la instalación de aplicaciones desde esa fuente.
@@ -93,9 +93,9 @@ Proyecto realizado para la asignatura **Desarrollo de Aplicaciones Móviles**, c
 
 ## Repositorios y descarga
 
--  [Descargar la versión más reciente](https://github.com/Lluvia-18/dale-la-vuelta-app/releases/latest)
+-  [Descargar la versión más reciente](https://github.com/Lluvia-18/dale-otra-vuelta-app/releases/latest)
 -  [Repositorio del código fuente](https://github.com/BadKitty-png/daleotravuelta)
--  [Consultar todas las versiones](https://github.com/Lluvia-18/dale-la-vuelta-app/releases)
+-  [Consultar todas las versiones](https://github.com/Lluvia-18/dale-otra-vuelta-app/releases)
 
 ## Aviso
 
