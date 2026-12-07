@@ -82,7 +82,6 @@ El proyecto busca disminuir residuos y fomentar una economía circular accesible
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-La versión académica utiliza **SQLite local**. Por ello, los datos se almacenan de forma independiente en cada dispositivo.
 
 ## Equipo ReCode
 
